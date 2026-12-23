@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+joblib
+scikit-learn==1.9.1
+
+
+
+
+
+
