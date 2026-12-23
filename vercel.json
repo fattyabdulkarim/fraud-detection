@@ -1,6 +1,5 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }],
   "functions": {
-    "api/index.py": { "includeFiles": "Notebook/**", "maxDuration": 60 }
+    "main.py": { "includeFiles": "Notebook/**", "maxDuration": 60 }
   }
 }
