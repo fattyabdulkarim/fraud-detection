@@ -75,3 +75,8 @@ def predict(transaction: Transaction):
         "is_fraud": int(prediction),
         "fraud_probability": round(float(probability), 4)
     }
+
+
+@app.get("/health")
+def health():
+    return {"status": "ok"}
